@@ -1,0 +1,13 @@
+:root {
+    --primary-color: #5A7FFF;
+    --secondary-color: #7C3AED;
+    --bg-color: #f8f9ff;
+  
+    --glass-bg: rgba(255,255,255,0.2);
+    --glass-border: rgba(255,255,255,0.3);
+  
+    --radius: 12px;
+  
+    --shadow-soft: 0 8px 20px rgba(0,0,0,0.08);
+  }
+  

@@ -1,0 +1,72 @@
+.contactCard{
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.2s;
+  }
+  
+  .contactCard:hover{
+    transform: translateY(-5px);
+  }
+  
+  .avatar{
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  }
+  
+  .contactInfo li{
+    border: none;
+    padding: 4px 0;
+    font-size: 14px;
+    color: #555;
+    font-weight: 400;
+  }
+  
+  .contactInfo span{
+    font-weight: 600;
+    color: #222;
+    margin-right: 6px;
+    font-weight: bold;
+  }
+  .actions{
+    display: flex;  
+    flex-direction: row;
+  }
+  .actions a , .actions button{
+    margin-right: 6px;
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: row;
+  }
+  .actions a:hover , .actions button:hover {
+    transform: translateY(-3px);
+  }
+  .view{
+    background: #3b82f6;
+  }
+  
+  .edit{
+    background: #f59e0b;
+  }
+  
+  .delete{
+    background: #ef4444;
+  }
+  
+  .actions button:hover{
+    opacity: 0.85;
+  }
+  
