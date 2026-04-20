@@ -5,7 +5,7 @@ This app allows users to **add, edit, search, and delete contacts** with a clean
 ---
 
 ## 🚀 Demo  
-👉 Live Demo: [https://parvizi96.github.io/contacts/](https://parvizi96.github.io/contacts/)
+👉 Live Demo: [https://parvizi96.github.io/contacts-manager/](https://parvizi96.github.io/contacts-manager/)
 ---
 
 ## ✨ Features
