@@ -17,7 +17,13 @@
     font-size: 20px;
     margin-right: 8px;
   }
-  
+  .logo {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  margin-right: 8px;
+}
+
   .brand:hover{
     color: #e0e7ff;
   }

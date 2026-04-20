@@ -4,8 +4,7 @@ import path from "path";
 
 export default defineConfig({
   plugins: [react()],
-
-  // ✅ مسیرهای کوتاه
+//  base: '/contacts-manager/',
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
@@ -16,14 +15,4 @@ export default defineConfig({
     },
   },
 
-  // ✅ تنظیم پراکسی وردپرس یا پشتیبان
-  server: {
-    proxy: {
-      "/wp-json": {
-        target: "https://nexbay.co/",
-        changeOrigin: true,
-        secure: false,
-      },
-    },
-  },
 });
